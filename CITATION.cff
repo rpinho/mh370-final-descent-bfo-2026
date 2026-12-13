@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Conditional inference on MH370 final-descent BFOs: vertical speed at 00:19:29 and 00:19:37"
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+date-released: 2026-12-13
+version: "2.0.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/rpinho/mh370-final-descent-bfo-2026"
+keywords:
+  - MH370
+  - burst frequency offset
+  - Inmarsat
+  - Bayesian inference
+  - coverage

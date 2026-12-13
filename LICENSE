@@ -1,0 +1,32 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Ricardo Pinho
+
+This repository's own text, code and results are licensed under CC BY 4.0, except as noted below.
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Third-party material and sources:
+- C. Ashton, A. Shuster Bruce, G. Colledge, M. Dickinson, "The Search for MH370",
+  The Journal of Navigation 68(1), 1-22 (2015), DOI 10.1017/S037346331400068X,
+  licensed CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).
+  code/model.py transcribes numerical values from its Tables 2, 3, 4 and 9 (satellite states,
+  BTO/BFO calibration constants, the delta-f_sat + delta-f_AFC series), plus its uplink/downlink
+  frequencies. code/test_c1.py transcribes Table 3 and Table 9 rows, and code/test_table9.py the
+  final Table 9 row. code/descent.py uses its
+  Table 1/6 measurement values. These transcriptions are used under CC BY 3.0 with this credit.
+  No figures are reproduced. PRIOR_ART.md and the referee reports quote a few short phrases from the
+  paper, with attribution.
+- code/model.py and code/test_c1.py are vendored unchanged from the author's parent BTO/BFO
+  project (same author, same licence as this repository), at the revision of 2026-12-13 with
+  these SHA-256 hashes:
+    model.py   7ad7547754f3ebce677a0591f211d6c6241f336865b608863e9d61a426638a11
+    test_c1.py b95cd1875cf93b44a361207f143a3e3404606ad29efd1a2eed4479e24b15488f
+- I. D. Holland, arXiv:1702.02432 (2017); IEEE AES Magazine 33(2) (2018), Copyright Commonwealth
+  of Australia. Numerical values (bounds, warm-up ranges) are cited. No figures are reproduced;
+  PRIOR_ART.md and the referee reports quote a few short phrases, with attribution.
+- S. Davey et al., "Bayesian Methods in the Search for MH370" (2016), DOI 10.1007/978-981-10-0379-0,
+  CC BY-NC 4.0. Numerical statistics are cited and a few short phrases are quoted with attribution in
+  PRIOR_ART.md and the referee reports; the book itself is not redistributed.
+- ATSB reports AE-2014-054 (2 Nov 2016 update; 3 Oct 2017 final report). Cited, with a few short
+  quoted phrases and attribution in PRIOR_ART.md and the referee reports.
+No source PDFs are distributed with this repository.

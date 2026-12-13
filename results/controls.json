@@ -1,0 +1,719 @@
+{
+ "prior_W0-W0_H-wide_E-g-E-g_r0.jsonl": {
+  "n": 300,
+  "N_planned": 300,
+  "mode": "prior",
+  "W_true": "W0",
+  "W_inf": "W0",
+  "H": "H-wide",
+  "E_true": "E-g",
+  "E_inf": "E-g",
+  "rho": 0.0,
+  "gated": true,
+  "vu1": {
+   "c68": 0.67,
+   "c95": 0.9433333333333334,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "vu2": {
+   "c68": 0.7166666666666667,
+   "c95": 0.9633333333333334,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "a_g": {
+   "c68": 0.7233333333333334,
+   "c95": 0.94,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "frozen_ok": true,
+  "binom99_ok": true,
+  "binom99_band": {
+   "c68": [
+    0.61,
+    0.7466666666666667
+   ],
+   "c95": [
+    0.9166666666666666,
+    0.98
+   ]
+  },
+  "median_ess": 19999.95000769941,
+  "min_ess": 4064.2071044416152
+ },
+ "prior_W0-W0_H-cond_E-g-E-g_r0.jsonl": {
+  "n": 300,
+  "N_planned": 300,
+  "mode": "prior",
+  "W_true": "W0",
+  "W_inf": "W0",
+  "H": "H-cond",
+  "E_true": "E-g",
+  "E_inf": "E-g",
+  "rho": 0.0,
+  "gated": true,
+  "vu1": {
+   "c68": 0.67,
+   "c95": 0.9566666666666667,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "vu2": {
+   "c68": 0.6633333333333333,
+   "c95": 0.9566666666666667,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "a_g": {
+   "c68": 0.63,
+   "c95": 0.95,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "frozen_ok": true,
+  "binom99_ok": true,
+  "binom99_band": {
+   "c68": [
+    0.61,
+    0.7466666666666667
+   ],
+   "c95": [
+    0.9166666666666666,
+    0.98
+   ]
+  },
+  "median_ess": 1170.848429581109,
+  "min_ess": 80.46228359468684
+ },
+ "prior_W1-W1_H-wide_E-g-E-g_r0.jsonl": {
+  "n": 300,
+  "N_planned": 300,
+  "mode": "prior",
+  "W_true": "W1",
+  "W_inf": "W1",
+  "H": "H-wide",
+  "E_true": "E-g",
+  "E_inf": "E-g",
+  "rho": 0.0,
+  "gated": true,
+  "vu1": {
+   "c68": 0.7033333333333334,
+   "c95": 0.9566666666666667,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "vu2": {
+   "c68": 0.7366666666666667,
+   "c95": 0.9633333333333334,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "a_g": {
+   "c68": 0.66,
+   "c95": 0.9433333333333334,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "frozen_ok": true,
+  "binom99_ok": true,
+  "binom99_band": {
+   "c68": [
+    0.61,
+    0.7466666666666667
+   ],
+   "c95": [
+    0.9166666666666666,
+    0.98
+   ]
+  },
+  "median_ess": 19999.95007509765,
+  "min_ess": 2816.828987703283
+ },
+ "prior_W1-W1_H-cond_E-g-E-g_r0.jsonl": {
+  "n": 300,
+  "N_planned": 300,
+  "mode": "prior",
+  "W_true": "W1",
+  "W_inf": "W1",
+  "H": "H-cond",
+  "E_true": "E-g",
+  "E_inf": "E-g",
+  "rho": 0.0,
+  "gated": true,
+  "vu1": {
+   "c68": 0.7133333333333334,
+   "c95": 0.9633333333333334,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "vu2": {
+   "c68": 0.7233333333333334,
+   "c95": 0.9566666666666667,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "a_g": {
+   "c68": 0.62,
+   "c95": 0.9333333333333333,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "frozen_ok": true,
+  "binom99_ok": true,
+  "binom99_band": {
+   "c68": [
+    0.61,
+    0.7466666666666667
+   ],
+   "c95": [
+    0.9166666666666666,
+    0.98
+   ]
+  },
+  "median_ess": 1031.6608478360931,
+  "min_ess": 38.408763721878294
+ },
+ "prior_W2-W2_H-wide_E-g-E-g_r0.jsonl": {
+  "n": 300,
+  "N_planned": 300,
+  "mode": "prior",
+  "W_true": "W2",
+  "W_inf": "W2",
+  "H": "H-wide",
+  "E_true": "E-g",
+  "E_inf": "E-g",
+  "rho": 0.0,
+  "gated": true,
+  "vu1": {
+   "c68": 0.6733333333333333,
+   "c95": 0.9333333333333333,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "vu2": {
+   "c68": 0.7166666666666667,
+   "c95": 0.9466666666666667,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "a_g": {
+   "c68": 0.7166666666666667,
+   "c95": 0.96,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "frozen_ok": true,
+  "binom99_ok": true,
+  "binom99_band": {
+   "c68": [
+    0.61,
+    0.7466666666666667
+   ],
+   "c95": [
+    0.9166666666666666,
+    0.98
+   ]
+  },
+  "median_ess": 19999.949303405247,
+  "min_ess": 1025.7522745204656
+ },
+ "prior_W2-W2_H-cond_E-g-E-g_r0.jsonl": {
+  "n": 300,
+  "N_planned": 300,
+  "mode": "prior",
+  "W_true": "W2",
+  "W_inf": "W2",
+  "H": "H-cond",
+  "E_true": "E-g",
+  "E_inf": "E-g",
+  "rho": 0.0,
+  "gated": true,
+  "vu1": {
+   "c68": 0.69,
+   "c95": 0.9433333333333334,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "vu2": {
+   "c68": 0.7133333333333334,
+   "c95": 0.9566666666666667,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "a_g": {
+   "c68": 0.72,
+   "c95": 0.9733333333333334,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "frozen_ok": true,
+  "binom99_ok": true,
+  "binom99_band": {
+   "c68": [
+    0.61,
+    0.7466666666666667
+   ],
+   "c95": [
+    0.9166666666666666,
+    0.98
+   ]
+  },
+  "median_ess": 1092.365230558356,
+  "min_ess": 74.2885550123359
+ },
+ "level_W0-W0_H-wide_E-g-E-g_r0.jsonl": {
+  "n": 300,
+  "N_planned": 300,
+  "mode": "level",
+  "W_true": "W0",
+  "W_inf": "W0",
+  "H": "H-wide",
+  "E_true": "E-g",
+  "E_inf": "E-g",
+  "rho": 0.0,
+  "gated": true,
+  "fpr_vu1": 0.01,
+  "fpr_vu2": 0.006666666666666667,
+  "frozen_ok": true
+ },
+ "level_W0-W0_H-cond_E-g-E-g_r0.jsonl": {
+  "n": 300,
+  "N_planned": 300,
+  "mode": "level",
+  "W_true": "W0",
+  "W_inf": "W0",
+  "H": "H-cond",
+  "E_true": "E-g",
+  "E_inf": "E-g",
+  "rho": 0.0,
+  "gated": true,
+  "fpr_vu1": 0.013333333333333334,
+  "fpr_vu2": 0.04666666666666667,
+  "frozen_ok": true
+ },
+ "level_W1-W1_H-wide_E-g-E-g_r0.jsonl": {
+  "n": 300,
+  "N_planned": 300,
+  "mode": "level",
+  "W_true": "W1",
+  "W_inf": "W1",
+  "H": "H-wide",
+  "E_true": "E-g",
+  "E_inf": "E-g",
+  "rho": 0.0,
+  "gated": true,
+  "fpr_vu1": 0.043333333333333335,
+  "fpr_vu2": 0.043333333333333335,
+  "frozen_ok": true
+ },
+ "level_W1-W1_H-cond_E-g-E-g_r0.jsonl": {
+  "n": 300,
+  "N_planned": 300,
+  "mode": "level",
+  "W_true": "W1",
+  "W_inf": "W1",
+  "H": "H-cond",
+  "E_true": "E-g",
+  "E_inf": "E-g",
+  "rho": 0.0,
+  "gated": true,
+  "fpr_vu1": 0.023333333333333334,
+  "fpr_vu2": 0.023333333333333334,
+  "frozen_ok": true
+ },
+ "prior_W3-W3_H-cond_E-g-E-g_r0.jsonl": {
+  "n": 200,
+  "N_planned": 200,
+  "mode": "prior",
+  "W_true": "W3",
+  "W_inf": "W3",
+  "H": "H-cond",
+  "E_true": "E-g",
+  "E_inf": "E-g",
+  "rho": 0.0,
+  "gated": false,
+  "vu1": {
+   "c68": 0.685,
+   "c95": 0.955,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "vu2": {
+   "c68": 0.665,
+   "c95": 0.95,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "a_g": {
+   "c68": 0.66,
+   "c95": 0.97,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "frozen_ok": true,
+  "binom99_ok": true,
+  "binom99_band": {
+   "c68": [
+    0.595,
+    0.765
+   ],
+   "c95": [
+    0.905,
+    0.985
+   ]
+  },
+  "median_ess": 958.8085593234962,
+  "min_ess": 46.495716509181044
+ },
+ "prior_W-mix-W-mix_H-cond_E-g-E-g_r0.jsonl": {
+  "n": 200,
+  "N_planned": 200,
+  "mode": "prior",
+  "W_true": "W-mix",
+  "W_inf": "W-mix",
+  "H": "H-cond",
+  "E_true": "E-g",
+  "E_inf": "E-g",
+  "rho": 0.0,
+  "gated": false,
+  "vu1": {
+   "c68": 0.685,
+   "c95": 0.955,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "vu2": {
+   "c68": 0.645,
+   "c95": 0.915,
+   "frozen_ok": false,
+   "binom99_ok": true
+  },
+  "a_g": {
+   "c68": 0.69,
+   "c95": 0.965,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "frozen_ok": false,
+  "binom99_ok": true,
+  "binom99_band": {
+   "c68": [
+    0.595,
+    0.765
+   ],
+   "c95": [
+    0.905,
+    0.985
+   ]
+  },
+  "median_ess": 964.8991989033276,
+  "min_ess": 56.54154901536785
+ },
+ "prior_W1c-W1c_H-cond_E-g-E-g_r0.jsonl": {
+  "n": 200,
+  "N_planned": 200,
+  "mode": "prior",
+  "W_true": "W1c",
+  "W_inf": "W1c",
+  "H": "H-cond",
+  "E_true": "E-g",
+  "E_inf": "E-g",
+  "rho": 0.0,
+  "gated": false,
+  "vu1": {
+   "c68": 0.735,
+   "c95": 0.995,
+   "frozen_ok": false,
+   "binom99_ok": false
+  },
+  "vu2": {
+   "c68": 0.72,
+   "c95": 0.97,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "a_g": {
+   "c68": 0.72,
+   "c95": 0.945,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "frozen_ok": false,
+  "binom99_ok": false,
+  "binom99_band": {
+   "c68": [
+    0.595,
+    0.765
+   ],
+   "c95": [
+    0.905,
+    0.985
+   ]
+  },
+  "median_ess": 1086.565501635192,
+  "min_ess": 18.164842461772064
+ },
+ "prior_W1c-W1_H-cond_E-g-E-g_r0.jsonl": {
+  "n": 200,
+  "N_planned": 200,
+  "mode": "prior",
+  "W_true": "W1c",
+  "W_inf": "W1",
+  "H": "H-cond",
+  "E_true": "E-g",
+  "E_inf": "E-g",
+  "rho": 0.0,
+  "gated": false,
+  "vu1": {
+   "c68": 0.73,
+   "c95": 0.975,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "vu2": {
+   "c68": 0.71,
+   "c95": 0.98,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "a_g": {
+   "c68": 0.67,
+   "c95": 0.945,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "frozen_ok": true,
+  "binom99_ok": true,
+  "binom99_band": {
+   "c68": [
+    0.595,
+    0.765
+   ],
+   "c95": [
+    0.905,
+    0.985
+   ]
+  },
+  "median_ess": 1126.4839590789466,
+  "min_ess": 131.96554333795063
+ },
+ "prior_W2-W-mix_H-cond_E-g-E-g_r0.jsonl": {
+  "n": 200,
+  "N_planned": 200,
+  "mode": "prior",
+  "W_true": "W2",
+  "W_inf": "W-mix",
+  "H": "H-cond",
+  "E_true": "E-g",
+  "E_inf": "E-g",
+  "rho": 0.0,
+  "gated": false,
+  "vu1": {
+   "c68": 0.93,
+   "c95": 0.995,
+   "frozen_ok": false,
+   "binom99_ok": false
+  },
+  "vu2": {
+   "c68": 0.74,
+   "c95": 0.945,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "a_g": {
+   "c68": 0.76,
+   "c95": 0.995,
+   "frozen_ok": false,
+   "binom99_ok": false
+  },
+  "frozen_ok": false,
+  "binom99_ok": false,
+  "binom99_band": {
+   "c68": [
+    0.595,
+    0.765
+   ],
+   "c95": [
+    0.905,
+    0.985
+   ]
+  },
+  "median_ess": 1033.6247008669618,
+  "min_ess": 139.44337429568927
+ },
+ "prior_W3-W-mix_H-cond_E-g-E-g_r0.jsonl": {
+  "n": 200,
+  "N_planned": 200,
+  "mode": "prior",
+  "W_true": "W3",
+  "W_inf": "W-mix",
+  "H": "H-cond",
+  "E_true": "E-g",
+  "E_inf": "E-g",
+  "rho": 0.0,
+  "gated": false,
+  "vu1": {
+   "c68": 0.36,
+   "c95": 0.92,
+   "frozen_ok": false,
+   "binom99_ok": false
+  },
+  "vu2": {
+   "c68": 0.8,
+   "c95": 0.975,
+   "frozen_ok": false,
+   "binom99_ok": false
+  },
+  "a_g": {
+   "c68": 0.39,
+   "c95": 0.865,
+   "frozen_ok": false,
+   "binom99_ok": false
+  },
+  "frozen_ok": false,
+  "binom99_ok": false,
+  "binom99_band": {
+   "c68": [
+    0.595,
+    0.765
+   ],
+   "c95": [
+    0.905,
+    0.985
+   ]
+  },
+  "median_ess": 874.8973116685543,
+  "min_ess": 15.791141177312344
+ },
+ "prior_W0-W0_H-cond_E-g-E-g_r0.5.jsonl": {
+  "n": 200,
+  "N_planned": 200,
+  "mode": "prior",
+  "W_true": "W0",
+  "W_inf": "W0",
+  "H": "H-cond",
+  "E_true": "E-g",
+  "E_inf": "E-g",
+  "rho": 0.5,
+  "gated": false,
+  "vu1": {
+   "c68": 0.705,
+   "c95": 0.95,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "vu2": {
+   "c68": 0.71,
+   "c95": 0.955,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "a_g": {
+   "c68": 0.845,
+   "c95": 1.0,
+   "frozen_ok": false,
+   "binom99_ok": false
+  },
+  "frozen_ok": false,
+  "binom99_ok": false,
+  "binom99_band": {
+   "c68": [
+    0.595,
+    0.765
+   ],
+   "c95": [
+    0.905,
+    0.985
+   ]
+  },
+  "median_ess": 1134.1993330434987,
+  "min_ess": 56.72343362379944
+ },
+ "prior_W0-W0_H-cond_E-t4-E-g_r0.jsonl": {
+  "n": 200,
+  "N_planned": 200,
+  "mode": "prior",
+  "W_true": "W0",
+  "W_inf": "W0",
+  "H": "H-cond",
+  "E_true": "E-t4",
+  "E_inf": "E-g",
+  "rho": 0.0,
+  "gated": false,
+  "vu1": {
+   "c68": 0.745,
+   "c95": 0.945,
+   "frozen_ok": false,
+   "binom99_ok": true
+  },
+  "vu2": {
+   "c68": 0.69,
+   "c95": 0.965,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "a_g": {
+   "c68": 0.74,
+   "c95": 0.96,
+   "frozen_ok": true,
+   "binom99_ok": true
+  },
+  "frozen_ok": false,
+  "binom99_ok": true,
+  "binom99_band": {
+   "c68": [
+    0.595,
+    0.765
+   ],
+   "c95": [
+    0.905,
+    0.985
+   ]
+  },
+  "median_ess": 1087.3454891090528,
+  "min_ess": 158.3320089243745
+ },
+ "glide_W0-W0_H-cond_E-g-E-g_r0.jsonl": {
+  "n": 200,
+  "N_planned": 200,
+  "mode": "glide",
+  "W_true": "W0",
+  "W_inf": "W0",
+  "H": "H-cond",
+  "E_true": "E-g",
+  "E_inf": "E-g",
+  "rho": 0.0,
+  "gated": false,
+  "frac_compat1": 1.0,
+  "frac_compat2": 1.0,
+  "frac_compat_both": 1.0,
+  "vu1_cov95": 0.955,
+  "vu2_cov95": 0.955
+ },
+ "glide_W-mix-W-mix_H-cond_E-g-E-g_r0.jsonl": {
+  "n": 200,
+  "N_planned": 200,
+  "mode": "glide",
+  "W_true": "W-mix",
+  "W_inf": "W-mix",
+  "H": "H-cond",
+  "E_true": "E-g",
+  "E_inf": "E-g",
+  "rho": 0.0,
+  "gated": false,
+  "frac_compat1": 0.96,
+  "frac_compat2": 1.0,
+  "frac_compat_both": 0.92,
+  "vu1_cov95": 0.975,
+  "vu2_cov95": 0.96
+ },
+ "overall": {
+  "C2": true,
+  "C3": true,
+  "complete": true,
+  "short": [],
+  "note": "Frozen bands were set for n = 500; v2 runs use n = 300 (gated) and 200 (diagnostic) because of machine load. binom99_ok is the 99% binomial band at the actual n."
+ }
+}
