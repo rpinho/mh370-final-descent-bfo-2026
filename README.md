@@ -1,5 +1,7 @@
 # MH370 final-descent BFOs: a conditional sensitivity analysis of vertical speed
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25162716.svg)](https://doi.org/10.5281/zenodo.25162716)
+
 Status: version 2 after three rounds of blind clean-room AI referee review: R1 REVISE (3 fatal items, including a 180° error in the 00:11 velocity, fixed and every cell rerun), R2 REVISE (1 fatal wording item, fixed), R3 ACCEPT with three editorial fixes (applied). Reports and a point-by-point response are in referee/. Version 1 results are kept in results_superseded_v1/ for comparison only. Not peer-reviewed.
 
 ## Question
